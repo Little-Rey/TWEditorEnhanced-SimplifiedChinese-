@@ -1,0 +1,2 @@
+# TWEditorEnhanced(SimplifiedChinese)
+TWEditorEnhanced Translated into SimplifiedChinese
